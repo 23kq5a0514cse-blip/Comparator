@@ -1,4 +1,0 @@
-Flask
-pdfplumber
-gunicorn
-fitz
