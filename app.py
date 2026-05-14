@@ -463,7 +463,7 @@ HTML = """
 
 <head>
 
-<title>AI Doctor Schedule Comparator</title>
+<title>Doctor Schedule Comparator</title>
 
 <style>
 
